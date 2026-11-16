@@ -40,7 +40,12 @@ def idade (idade):
 
 
 
-
+@app.route("/disciplinas")
+def disciplinas():
+    lista = ["Programação Web", "Banco de Dados"
+           "Redes", "Inglês Técnico"]
+    return render_template("disciplinas.html",
+                            disciplinas=lista)
 
 
 
