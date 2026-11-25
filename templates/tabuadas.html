@@ -13,15 +13,6 @@
    <li a href="/tabuada/{{ i }}'>Tabuada do {{ i }}</a></li>
 {% endfor %}
 </ul>
-<h1>Tabuada do {{ n }}</h1>
-<p>
-{% if n > 1 %}
-    <a href="/tabuada/{{ n - 1 }}">‹ Anterior</a>
-{% endif %}
-{% if n < 10 %}
-    <a href="/tabuada/{{ n + 1 }}">Próxima ›</a>
-  {% endif %}
-
 
 <a href="/tabuadas">ver todas as tabuadas</a>
 <a hef="/">voltar ao inicio</a>
