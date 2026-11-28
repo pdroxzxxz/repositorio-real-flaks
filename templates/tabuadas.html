@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head><meta charset="UTF-8"><title>Tabuada</title></head>
+<body>
+  <h1>escolha uma tabuada{{ n }}</h1>
+  <ul>
+  {% for i in range(1, 11)%}
+   <li><a href="/tabuada{{ i }}">tabuada do {{ i }}</a></li>
+  {% endfor %}
+  </ul>
+  <a href="?tabuadas">Ver todas as tabuadas</a>
+  <a href="/">Voltar ao início</a>
+</body>
+</html>

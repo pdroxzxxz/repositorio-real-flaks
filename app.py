@@ -53,6 +53,10 @@ def tabuada(n):
   return render_template("tabuada.html", n=n)
 
 
+@app.route("/tabuadas")
+def tabuadas():
+  return render_template("tabuadas.html")
+
 
 
 
