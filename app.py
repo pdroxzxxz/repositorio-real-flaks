@@ -48,11 +48,10 @@ def disciplinas():
                             disciplinas=lista)
 
 
+@app.route("/tabuada/<int:n>")
+def tabuada(n):
+  return render_template("tabuada.html", n=n)
 
-
-@app.route("/tabuada")
-def tabuada():
-    return render_template("tabuada.html")
 
 
 
