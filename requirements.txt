@@ -1,1 +1,10 @@
 Flask>=3.0,<4.0
+seu-repositorio/
+app.py app Flask (_name_)
+requirements.txt tem a linha Flask
+aluno_service.py
+curso_service.py
+templates/
+index.html
+aluno/
+curso/
