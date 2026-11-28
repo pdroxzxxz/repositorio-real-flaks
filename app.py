@@ -50,9 +50,9 @@ def disciplinas():
 
 
 
-@app.route("/tabuadas")
-def tabuadas():
-    return render_template("tabuadas.html")
+@app.route("/tabuada")
+def tabuada():
+    return render_template("tabuada.html")
 
 
 
