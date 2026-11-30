@@ -61,13 +61,6 @@ def tabuadas():
 
 
 
-@app.route("/aluno/")
-def listar_alunos():
-    alunos = aluno_service.Listar()
-    return render_template("aluno/Listar.html", alunos=alunos)
-
-
-
 
 
 
