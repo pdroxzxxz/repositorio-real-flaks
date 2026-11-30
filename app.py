@@ -1,5 +1,5 @@
 from flask import Flask, render_template
-
+import aluno_service
 app = Flask(__name__)
 
 
@@ -61,11 +61,10 @@ def tabuadas():
 
 
 
-
-
-import aluno_service
-
-alunos = aluno_service.listar()
+@app.route("/aluno/")
+def listar_alunos():
+    alunos = aluno_service.Listar()
+    return render_template("aluno/Listar.html", alunos=alunos)
 
 
 
