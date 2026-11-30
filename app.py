@@ -62,6 +62,22 @@ def tabuadas():
 
 
 
+
+import aluno_service
+
+alunos = aluno_service.listar()
+
+
+
+
+
+
+
+
+
+
+
+
 #deve ficar no final do arquivo
 if __name__ == "__main__":
     # host=0.0.0.0 permite o encaminhamento da porta no Codespaces.

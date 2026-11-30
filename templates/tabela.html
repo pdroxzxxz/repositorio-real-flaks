@@ -1,0 +1,10 @@
+<tbody>
+ {% for aluno in alunos %}
+<tr>
+    <td>{{ aluno.id }}</td>
+    <td>{{ aluno.nome }}</td>
+</tr>
+{% else %}
+<tr><td>Nenhum aluno cadastrado.</td></tr>
+{% endfor %}
+</tbody>
