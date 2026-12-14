@@ -66,7 +66,12 @@ def salvar_aluno():
         aluno_service.editar(int(id_aluno), nome, telefone, cidade)
 
     return redirect("/aluno/")
-                           
+
+@app.route("/aluno/<int:id_aluno>/remover", methods=["POST"])
+def remover_aluno(id_aluno):
+    aluno_service.remover(id_aluno)
+    return redirect("/aluno/")
+
 @app.route("/curso/")
 def listar_cursos():
     cursos = curso_service.listar()
@@ -98,6 +103,11 @@ def salvar_curso():
 
     return redirect("/curso/")
 
+@app.route("/curso/<int:id_curso>/remover", methods=["POST"])
+def remover_curso(id_curso):
+    curso_service.remover(id_curso)
+    return redirect("/curso/")
+
 @app.route("/professor/")
 def listar_professores():
     professores = professor_service.listar()
@@ -113,6 +123,11 @@ def editar_professor(id_professor):
     if professor is None:
         return redirect("/professor/")
     return render_template("professor/form.html", professor=professor)
+
+@app.route("/professor/<int:id_professor>/remover", methods=["POST"])
+def remover_professor(id_professor):
+    professor_service.remover(id_professor)
+    return redirect("/professor/")
 
 @app.route("/professor/salvar", methods=["POST"])
 def salvar_professor():
@@ -174,6 +189,11 @@ def salvar_disciplina():
             int(id_disciplina), nome, cargahoraria, semestre
         )
 
+    return redirect("/disciplina/")
+
+@app.route("/disciplina/<int:id_disciplina>/remover", methods=["POST"])
+def remover_disciplina(id_disciplina):
+    disciplina_service.remover(id_disciplina)
     return redirect("/disciplina/")
 
 
